@@ -40,95 +40,68 @@
 <body>
 <main>
   <h1>Privacy Policy for WhosThere</h1>
-  <p class="updated">Last updated: 24 November 2026</p>
+  <p class="updated">Last updated: 4 December 2026</p>
 
-  <p>WhosThere ("the app") is an Android app that protects your phone and your private things. It takes a photo of
-  whoever tries to get into your phone, keeps a private vault for your photos, videos, files and notes, can lock
-  other apps, and can disguise itself on your home screen. This policy explains what the app accesses, what it
-  stores, and what it shares.</p>
+  <div class="summary">The short version: WhosThere has no servers, no accounts, no ads and no analytics. What it creates stays on your phone. The released app does not have permission to use the internet and takes no part in Android cloud backup or phone-to-phone transfer. We do not collect, sell or share your data.</div>
 
-  <div class="summary">
-    <strong>The short version:</strong> WhosThere has no servers, no accounts, no ads and no analytics. Everything
-    stays on your phone. The released app does not even have permission to use the internet, and it does not take
-    part in Android cloud backup. We do not collect, sell or share your data.
-  </div>
-
-  <h2>1. Data the app handles</h2>
-  <p>All of the following is created on your device and stored only on your device, in the app's private storage and
-  a local database:</p>
-  <div class="table-wrap">
-  <table>
-    <thead><tr><th>Data</th><th>Why it is used</th></tr></thead>
-    <tbody>
-      <tr><td><strong>Intruder photos</strong> (front camera)</td><td>Taken when a trigger you have switched on fires: wrong unlock attempts, a SIM card change, the charger being unplugged, airplane mode or power-off, or the screen turning on. They show you who tried to get in.</td></tr>
-      <tr><td><strong>Event details</strong></td><td>The time and type of each trigger, shown next to the photo.</td></tr>
-      <tr><td><strong>Screenshots of other apps</strong></td><td>Only if you turn on screenshot monitoring: pictures of the screen while another app is open, to show what was done. You choose which apps to skip.</td></tr>
-      <tr><td><strong>Activity log</strong></td><td>Which apps were opened and for how long while protection was on, read from Android's usage statistics. Only if you allow usage access.</td></tr>
-      <tr><td><strong>List of installed apps</strong></td><td>Read on your phone to let you pick apps to lock or to skip. It is not stored outside the app and never leaves the phone.</td></tr>
-      <tr><td><strong>Vault files</strong></td><td>Photos, videos and files you choose to add. They are copied into the app's private storage. There is a real vault and an optional decoy vault.</td></tr>
-      <tr><td><strong>Secure notes</strong></td><td>The text, formatting, pictures, colours and decorations of notes you write. Protected notes ask for your code again before they open.</td></tr>
-      <tr><td><strong>Locked apps list</strong></td><td>Which apps you chose to lock, so the app can cover them until you unlock.</td></tr>
-      <tr><td><strong>PINs, patterns, passwords and codes</strong></td><td>Your app PIN, vault code and decoy code. They are kept in the phone's secure storage and are not shared with anyone.</td></tr>
-      <tr><td><strong>App settings</strong></td><td>Your choices, such as triggers, lock delay, theme, colours, app icon disguise and the tour you have seen.</td></tr>
-    </tbody>
-  </table>
-  </div>
-
-  <h2>2. Permissions, and when the app asks</h2>
-  <p>WhosThere asks for a permission only when you use the feature that needs it. Nothing is asked when you first
-  open the app.</p>
+  <h2>1. What the app stores on your phone</h2>
+  <p>All of this is created on your device and kept in the app's private storage and local database. It is only collected for the features you use.</p>
   <ul>
-    <li><strong>Camera, Device administrator, Notifications, Battery optimisation exemption:</strong> asked when you turn protection on, and only the ones still missing. The camera takes the intruder photo. Device administrator lets the app notice failed unlock attempts and makes uninstalling it harder for an intruder; it does not let us lock, wipe or control your phone. Notifications tell you when something was caught. The battery exemption and the foreground service keep protection running while the phone is locked and after a restart.</li>
-    <li><strong>Usage access:</strong> asked on the Activity tab. It lets the app show which apps were used.</li>
-    <li><strong>Accessibility service:</strong> asked when you turn on screenshots of other apps, after a clear explanation. It is used only to notice which app is on screen so a screenshot can be taken. It does not read, record or send what you type or what is on your screen, other than the screenshots you enabled, which stay on your phone.</li>
-    <li><strong>Notification access:</strong> asked when you lock apps, so that notifications from locked apps can be hidden. The app does not store or send those notifications.</li>
-    <li><strong>Photos and media:</strong> asked when you add items to the vault or restore them. When you add items, the app asks Android to remove the originals from your gallery, and Android shows its own confirmation.</li>
-    <li><strong>Phone state:</strong> detect a SIM change.</li>
-    <li><strong>Biometrics (fingerprint):</strong> optional. Android checks your fingerprint and only tells the app yes or no. The app never receives your fingerprint.</li>
-    <li><strong>Run at startup:</strong> bring protection back after a restart.</li>
-  </ul>
-  <p>You can take back any permission in Android settings at any time. The matching feature then stops working.</p>
-
-  <h2>3. App disguise and privacy features</h2>
-  <ul>
-    <li><strong>Disguise:</strong> you can make the app look like a Calculator, Clock or Flashlight on your home screen. It opens with your app PIN. The flashlight uses the phone's torch and takes no photos.</li>
-    <li><strong>Hidden previews:</strong> the app hides its screen in the recent-apps list and covers it when you leave, so private content is not shown.</li>
-    <li><strong>Decoy vault:</strong> a second code opens a clean-looking vault, in case someone forces you to open it.</li>
+    <li>Intruder photos from the front camera, when a trigger you switched on happens: wrong unlock attempts, a wrong app PIN, SIM card change, charger unplugged, airplane mode or switch-off, or the screen turning on.</li>
+    <li>Details of each capture: time, kind of trigger, number of wrong tries, battery level, type of network connection and SIM or carrier information.</li>
+    <li>Screenshots of other apps, only if you turn that on. You choose which apps to skip.</li>
+    <li>Activity log: which apps were opened and for how long while protection was on, if you allow usage access.</li>
+    <li>The list of installed apps, read so you can choose apps to lock or skip, and your list of locked apps.</li>
+    <li>Vault items: the photos, videos, files and notes you add, in a real vault and an optional decoy vault.</li>
+    <li>Your PIN, pattern, password, vault, decoy and disguise codes, kept as scrambled (hashed) values in the phone's secure storage.</li>
+    <li>Your settings: triggers, lock timing, theme, colours, background photo, lock screen style, app icon disguise and which tips you have seen, and that you accepted the terms.</li>
   </ul>
 
-  <h2>4. What we do not do</h2>
+  <h2>2. Permissions</h2>
+  <p>A permission is asked only when you use the feature that needs it.</p>
   <ul>
-    <li>We do not run servers that receive your data, and the released app has no internet permission.</li>
-    <li>We do not upload your photos, screenshots, vault, notes or settings anywhere. There is no cloud backup.</li>
-    <li>We do not collect, sell, rent or share personal data.</li>
-    <li>We do not use advertising, analytics or tracking tools.</li>
-    <li>We do not require an account.</li>
+    <li>Camera: takes the intruder photo.</li>
+    <li>Device administrator: lets the app notice failed unlock attempts and makes removing it harder for an intruder. It is not used to wipe or control your phone.</li>
+    <li>Notifications: tells you when something was caught.</li>
+    <li>Battery optimisation exemption, foreground service and run at startup: keep protection running while the phone is locked and after a restart.</li>
+    <li>Usage access: shows which apps were used.</li>
+    <li>Accessibility service: notices which app is on screen so it can take the screenshots you turned on and show the code screen over apps you locked. When you tap an icon on your home screen, its name is compared with your locked apps and is not kept. It does not record or send what you type.</li>
+    <li>Notification access: hides notifications from locked apps. Their content is not stored or sent.</li>
+    <li>Photos and media: lets you add items to the vault, and export or restore them.</li>
+    <li>Phone state: detects a SIM card change.</li>
+    <li>Fingerprint: optional. Android checks it and tells the app only yes or no. The app never receives your fingerprint.</li>
   </ul>
-  <p>If you choose to share or export something yourself (for example a photo from Evidence or a vault file), it
-  goes where you send it, through Android's own share screen. That is your choice and outside the app.</p>
 
-  <h2>5. Data retention and deletion</h2>
-  <p>Your data stays on your device until you delete it. You can delete single captures, vault items and notes in
-  the app, and the app can remove old captures automatically using limits you set under Saved photos.
-  <strong>Erase everything</strong> in Settings (it asks for your PIN) removes all data and settings and returns the
-  app to a brand new state. Uninstalling the app also removes everything it stored.</p>
+  <h2>3. Disguise and privacy features</h2>
+  <p>You can make the app look like a Calculator, Clock or Flashlight. Screenshots and screen recording of the app are blocked unless you allow them in Settings. The app also covers its screen when you leave, to keep it out of the recent-apps list. A decoy code can open an empty-looking vault. The Flashlight uses the torch and takes no photos.</p>
+
+  <h2>4. Sharing</h2>
+  <p>We do not receive your data and do not share it with anyone. Nothing is uploaded. No advertising, analytics or tracking tools are used. If you share or export an item yourself, it goes where you send it through Android's share or file screens, and that service's own policy applies.</p>
+  <p>Google Play, which delivers the app, may give the developer general figures such as installs and crash reports under Google's own policy.</p>
+
+  <h2>5. Keeping and deleting</h2>
+  <p>Your data stays until you delete it. You can delete single captures, vault items and notes, and set limits so old captures are removed automatically. "Erase everything" in Settings (it asks for your PIN) removes all data and settings. Uninstalling the app also removes everything it stored. Copies you exported or shared are not removed.</p>
 
   <h2>6. Security</h2>
-  <p>Your codes are kept in the phone's secure storage. The app is protected by your PIN, pattern or password, and
-  an optional fingerprint. Turning protection off or changing sensitive settings asks for your PIN again. Wrong
-  codes make the app wait before you can try again. No method of storage is perfectly secure, and keeping your
-  phone's own screen lock on is part of keeping your data safe.</p>
+  <p>The app is protected by your PIN, pattern or password and an optional fingerprint. Sensitive changes ask for your code again, and wrong codes make you wait before trying again. Your data is held in Android's private app storage. Photos, videos and files in the vault and decoy vault are also encrypted (AES-256) with a key protected by Android's key store. While you view, share or restore one, a temporary readable copy is made in the app's private storage and removed afterwards. Notes, intruder photos, screenshots and the activity log are not separately encrypted by the app. No method of storage is perfectly secure, so keep your phone's own screen lock on.</p>
 
-  <h2>7. Children</h2>
+  <h2>7. People who are photographed or recorded</h2>
+  <p>The app can photograph a person using your phone and capture what is on its screen. You decide whether to use these features and you are responsible for that data, including any notice or consent the law requires.</p>
+
+  <h2>8. Your rights</h2>
+  <p>Because your data is only on your phone, you can see, export and delete it yourself in the app. Contact us if you have a question or a complaint. You may also contact your local data protection authority.</p>
+
+  <h2>9. Children</h2>
   <p>WhosThere is not directed at children under 13, and we do not knowingly collect information from them.</p>
 
-  <h2>8. Changes to this policy</h2>
-  <p>If this policy changes, we will update the date at the top and publish the new version at the same location.
-  Material changes will also be noted in the app's release notes.</p>
+  <h2>10. Changes</h2>
+  <p>If this policy changes, the date changes too. Important changes are shown in the app or its release notes.</p>
 
-  <h2>9. Contact</h2>
-  <p>Questions about this policy: <strong><a href="mailto:itofilabs@gmail.com">itofilabs@gmail.com</a></strong></p>
-  <p>Developer: <strong>ITOFI LABS</strong></p>
+  <h2>11. Contact</h2>
+  <p>Developer: Ghulam Nasir, publishing as Itofi Labs.</p>
+  <p>Questions about this policy: <a href="mailto:itofilabs@gmail.com">itofilabs@gmail.com</a></p>
+
+  <p class="updated">© 2026 WhosThere. All rights reserved.</p>
 </main>
 </body>
 </html>
