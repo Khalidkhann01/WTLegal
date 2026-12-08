@@ -40,7 +40,7 @@
 <body>
 <main>
   <h1>Privacy Policy for WhosThere</h1>
-  <p class="updated">Last updated: 4 December 2026</p>
+  <p class="updated">Last updated: 8 December 2026</p>
 
   <div class="summary">The short version: WhosThere has no servers, no accounts, no ads and no analytics. What it creates stays on your phone. The released app does not have permission to use the internet and takes no part in Android cloud backup or phone-to-phone transfer. We do not collect, sell or share your data.</div>
 
@@ -50,37 +50,39 @@
     <li>Intruder photos from the front camera, when a trigger you switched on happens: wrong unlock attempts, a wrong app PIN, SIM card change, charger unplugged, airplane mode or switch-off, or the screen turning on.</li>
     <li>Details of each capture: time, kind of trigger, number of wrong tries, battery level, type of network connection and SIM or carrier information.</li>
     <li>Screenshots of other apps, only if you turn that on. You choose which apps to skip.</li>
-    <li>Activity log: which apps were opened and for how long while protection was on, if you allow usage access.</li>
+    <li>Activity log: which apps were opened and for how long while protection was on, if you allow usage access. WhosThere itself and your phone's home screen are left out.</li>
     <li>The list of installed apps, read so you can choose apps to lock or skip, and your list of locked apps.</li>
     <li>Vault items: the photos, videos, files and notes you add, in a real vault and an optional decoy vault.</li>
     <li>Your PIN, pattern, password, vault, decoy and disguise codes, kept as scrambled (hashed) values in the phone's secure storage.</li>
-    <li>Your settings: triggers, lock timing, theme, colours, background photo, lock screen style, app icon disguise and which tips you have seen, and that you accepted the terms.</li>
+    <li>Your settings: triggers, lock timing (how long the app and the vault stay open after you leave), whether Recents is locked, theme, colours, lock screen style (PIN pad, pattern line or password field), background photo, app icon disguise, text size, language, how you ordered and pinned your vault folders and tabs, which tips you have seen, how many times the app has been opened and when it last asked for a rating, and that you accepted the terms. None of this leaves your phone. The app reads your phone's language setting only to choose its own language, its date only to offer the seasonal theme, and how much memory it has only to decide whether decorations move; nothing is sent.</li>
   </ul>
 
   <h2>2. Permissions</h2>
   <p>A permission is asked only when you use the feature that needs it.</p>
   <ul>
     <li>Camera: takes the intruder photo.</li>
-    <li>Device administrator: lets the app notice failed unlock attempts and makes removing it harder for an intruder. It is not used to wipe or control your phone.</li>
+    <li>Device administrator: lets the app notice failed unlock attempts on your phone's lock screen and makes removing it harder for an intruder. When you enter your code to remove WhosThere, the app switches it off itself so Android can uninstall it. It is not used to wipe or control your phone.</li>
+    <li>Remove-app permission: lets the app open Android's own "Uninstall this app?" box after you entered your code or used a fingerprint you allowed. It cannot remove anything by itself: you confirm in Android's box.</li>
     <li>Notifications: tells you when something was caught.</li>
     <li>Battery optimisation exemption, foreground service and run at startup: keep protection running while the phone is locked and after a restart.</li>
     <li>Usage access: shows which apps were used.</li>
-    <li>Accessibility service: notices which app is on screen so it can take the screenshots you turned on and show the code screen over apps you locked. When you tap an icon on your home screen, its name is compared with your locked apps and is not kept. It does not record or send what you type.</li>
+    <li>Accessibility service: notices which app is on screen so it can take the screenshots you turned on and show the code screen over apps you locked. It also asks for your code before WhosThere is removed (when you tap Uninstall or Clear data on its App info page, and at Android's own removal box), and covers the recent-apps screen (Recents) when a locked app is in it, by reading app names on that screen only to see whether a locked app is shown. When you tap an icon on your home screen, its name is compared with your locked apps and is not kept. It does not record or send what you type.</li>
     <li>Notification access: hides notifications from locked apps. Their content is not stored or sent.</li>
     <li>Photos and media: lets you add items to the vault, and export or restore them.</li>
     <li>Phone state: detects a SIM card change.</li>
-    <li>Fingerprint: optional. Android checks it and tells the app only yes or no. The app never receives your fingerprint.</li>
+    <li>Fingerprint: optional. Android checks it and tells the app only yes or no. The app never receives your fingerprint. A fingerprint you have allowed on your phone can also stand in for your code when you remove WhosThere, so a forgotten code does not make the app impossible to remove; you can switch this off in Settings.</li>
   </ul>
 
   <h2>3. Disguise and privacy features</h2>
-  <p>You can make the app look like a Calculator, Clock or Flashlight. Screenshots and screen recording of the app are blocked unless you allow them in Settings. The app also covers its screen when you leave, to keep it out of the recent-apps list. A decoy code can open an empty-looking vault. The Flashlight uses the torch and takes no photos.</p>
+  <p>You can make the app look like a Calculator, Clock or Flashlight. Screenshots and screen recording of the app are blocked unless you allow them in Settings. The app also covers its screen when you leave, to keep it out of the recent-apps list. With "Lock Recents" on (the default), the recent-apps screen also asks for your code when a locked app is in it and the app's own lock time (set under "Lock when I leave the app") has run out. You can turn this off in Settings; that asks for your code. A decoy code can open an empty-looking vault. The Flashlight uses the torch and takes no photos. "Hide the app" on the Home screen changes the icon and name WhosThere shows on your phone.</p>
 
   <h2>4. Sharing</h2>
   <p>We do not receive your data and do not share it with anyone. Nothing is uploaded. No advertising, analytics or tracking tools are used. If you share or export an item yourself, it goes where you send it through Android's share or file screens, and that service's own policy applies.</p>
   <p>Google Play, which delivers the app, may give the developer general figures such as installs and crash reports under Google's own policy.</p>
+  <p>After you have opened the app a few times it may ask whether you would like to rate it. "Not now" closes the question, and it comes back later at most twice (after 3 days, then after 5 days) before it stops for good. If you tap "Rate us", Android shows Google Play's own review box. What you write goes to Google under Google's policy; we do not receive it from the app and do not see who rated.</p>
 
   <h2>5. Keeping and deleting</h2>
-  <p>Your data stays until you delete it. You can delete single captures, vault items and notes, and set limits so old captures are removed automatically. "Erase everything" in Settings (it asks for your PIN) removes all data and settings. Uninstalling the app also removes everything it stored. Copies you exported or shared are not removed.</p>
+  <p>Your data stays until you delete it. You can delete single captures, vault items and notes, and set limits so old captures are removed automatically. Photos and screenshots taken from now on are kept for 30 days unless you choose another time (3, 7 or 30 days, a number of hours, days, months or years, or forever) under the settings icon of the Evidence tab. "Erase everything" in Settings (it asks for your code) removes all data and settings, and switches off the device administrator, the Accessibility service, camera and notifications where Android lets an app do that. Notification access, usage access and the battery setting can only be switched off in Android settings. Uninstalling the app also removes everything it stored. Copies you exported or shared are not removed.</p>
 
   <h2>6. Security</h2>
   <p>The app is protected by your PIN, pattern or password and an optional fingerprint. Sensitive changes ask for your code again, and wrong codes make you wait before trying again. Your data is held in Android's private app storage. Photos, videos and files in the vault and decoy vault are also encrypted (AES-256) with a key protected by Android's key store. While you view, share or restore one, a temporary readable copy is made in the app's private storage and removed afterwards. Notes, intruder photos, screenshots and the activity log are not separately encrypted by the app. No method of storage is perfectly secure, so keep your phone's own screen lock on.</p>
