@@ -47,7 +47,7 @@
   <h2>1. What the app stores on your phone</h2>
   <p>All of this is created on your device and kept in the app's private storage and local database. It is only collected for the features you use.</p>
   <ul>
-    <li>Intruder photos from the front camera, when a trigger you switched on happens: wrong unlock attempts, a wrong app PIN, SIM card change, charger unplugged, airplane mode or switch-off, or the screen turning on.</li>
+    <li>Intruder photos from the front camera, when a trigger you switched on happens: wrong unlock attempts, a wrong app PIN, SIM card change, charger unplugged, airplane mode, or the screen turning on.</li>
     <li>Details of each capture: time, kind of trigger, number of wrong tries, battery level, type of network connection and SIM or carrier information.</li>
     <li>Screenshots of other apps, only if you turn that on. You choose which apps to skip.</li>
     <li>Activity log: which apps were opened and for how long while protection was on, if you allow usage access. WhosThere itself and your phone's home screen are left out.</li>
@@ -61,16 +61,15 @@
   <p>A permission is asked only when you use the feature that needs it.</p>
   <ul>
     <li>Camera: takes the intruder photo.</li>
-    <li>Device administrator: lets the app notice failed unlock attempts on your phone's lock screen and makes removing it harder for an intruder. When you enter your code to remove WhosThere, the app switches it off itself so Android can uninstall it. It is not used to wipe or control your phone.</li>
-    <li>Remove-app permission: lets the app open Android's own "Uninstall this app?" box after you entered your code or used a fingerprint you allowed. It cannot remove anything by itself: you confirm in Android's box.</li>
+    <li>Device administrator: lets the app notice failed unlock attempts on your phone's lock screen and makes removing it harder for an intruder. To uninstall WhosThere, first turn it off in Android's device administrator settings. It is not used to wipe or control your phone.</li>
     <li>Notifications: tells you when something was caught.</li>
     <li>Battery optimisation exemption, foreground service and run at startup: keep protection running while the phone is locked and after a restart.</li>
     <li>Usage access: shows which apps were used.</li>
-    <li>Accessibility service: notices which app is on screen so it can take the screenshots you turned on and show the code screen over apps you locked. It also asks for your code before WhosThere is removed (when you tap Uninstall or Clear data on its App info page, and at Android's own removal box), and covers the recent-apps screen (Recents) when a locked app is in it, by reading app names on that screen only to see whether a locked app is shown. When you tap an icon on your home screen, its name is compared with your locked apps and is not kept. It does not record or send what you type.</li>
+    <li>Accessibility service: notices which app is on screen so it can take the screenshots you turned on and show the code screen over apps you locked. It also covers the recent-apps screen (Recents) when a locked app is in it, by reading app names on that screen only to see whether a locked app is shown. When you tap an icon on your home screen, its name is compared with your locked apps and is not kept. It does not record or send what you type.</li>
     <li>Notification access: hides notifications from locked apps. Their content is not stored or sent.</li>
     <li>Photos and media: lets you add items to the vault, and export or restore them.</li>
     <li>Phone state: detects a SIM card change.</li>
-    <li>Fingerprint: optional. Android checks it and tells the app only yes or no. The app never receives your fingerprint. A fingerprint you have allowed on your phone can also stand in for your code when you remove WhosThere, so a forgotten code does not make the app impossible to remove; you can switch this off in Settings.</li>
+    <li>Fingerprint: optional. Android checks it and tells the app only yes or no. The app never receives your fingerprint.</li>
   </ul>
 
   <h2>3. Disguise and privacy features</h2>
